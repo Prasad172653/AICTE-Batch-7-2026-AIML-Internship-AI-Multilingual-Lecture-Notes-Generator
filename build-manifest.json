@@ -1,0 +1,25 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [
+    "static/chunks/1d697_next_dist_build_polyfills_polyfill-nomodule.js"
+  ],
+  "lowPriorityFiles": [
+    "static/development/_ssgManifest.js",
+    "static/development/_buildManifest.js"
+  ],
+  "rootMainFiles": [
+    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_205fc72e._.js",
+    "static/chunks/1d697_next_dist_compiled_react-dom_c64b2c71._.js",
+    "static/chunks/1d697_next_dist_compiled_react-server-dom-turbopack_353bcc32._.js",
+    "static/chunks/1d697_next_dist_compiled_next-devtools_index_cd2f75b8.js",
+    "static/chunks/1d697_next_dist_compiled_74ef2441._.js",
+    "static/chunks/1d697_next_dist_client_8c6c0b9a._.js",
+    "static/chunks/1d697_next_dist_5d043340._.js",
+    "static/chunks/1d697_@swc_helpers_cjs_4779bb71._.js",
+    "static/chunks/lecture-notes-app_a0ff3932._.js",
+    "static/chunks/turbopack-lecture-notes-app_9c23569f._.js"
+  ]
+}
